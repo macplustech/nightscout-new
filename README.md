@@ -56,7 +56,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md)
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
-
+     
 - [Install](#install)
   - [Supported configurations:](#supported-configurations)
   - [Recommended minimum browser versions for using Nightscout:](#recommended-minimum-browser-versions-for-using-nightscout)
@@ -824,7 +824,7 @@ License
 [agpl-3]: http://www.gnu.org/licenses/agpl-3.0.txt
 
     cgm-remote-monitor - web app to broadcast cgm readings
-    Copyright (C) 2017 Nightscout contributors.  See the COPYRIGHT file
+    Copyright (C) 2017 Nightscout contributors.  See thee COPYRIGHT file
     at the root directory of this distribution and at
     https://github.com/nightscout/cgm-remote-monitor/blob/master/COPYRIGHT
 
